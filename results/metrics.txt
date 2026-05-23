@@ -1,0 +1,13 @@
+Decision Tree:
+  accuracy: 0.9864
+  precision: 0.9868
+  recall: 0.9864
+
+KMeans Clustering:
+  silhouette_score: 0.2925
+
+Linear Regression:
+  rmse: 4.9154
+  mae: 3.8455
+  r2: 0.8630
+
